@@ -1,0 +1,22 @@
+*{
+ box-sizing:border-box;
+ margin: 0;
+ padding: 0;
+}
+
+img {
+    width: 300px;
+    text-align: center;
+    display: inline;
+}
+
+h1 {
+    display: block;
+    font-family: Georgia, serif;
+    text-align: center;
+    color:#262f3b;
+}
+
+main {
+    /* text-align: center; */
+}
